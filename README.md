@@ -25,7 +25,7 @@ Importe ou copie a função `juros(capital, taxa)` do `calc.js` e chame, por exe
 
 ## 👨‍💻 Autor
 
-[Kaua Teixeira Nascimento](https://github.com/reireymond)
+[Kaua Teixeira Nascimento](https://github.com/Hey-Reymond)
 
 ## 📄 Licença
 
